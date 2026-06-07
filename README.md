@@ -7,36 +7,44 @@ The formula used is:
 
 Area = (Base × Height) / 2
 
+---
+
 ## 🛠️ Language & Tools
 - Language: C#
 - IDE: Visual Studio
 - Framework: .NET
+
+---
 
 ## 🚀 How to Run
 1. Clone the repository
 2. Open `Area of a Triangle.slnx` in Visual Studio
 3. Press `F5` to run
 
+---
+
 ## 📌 Example
 
-**Input**
+### Input
 ```text
 Base: 10
 Height: 5
 ```
 
-**Output**
+### Output
 ```text
 The area of the triangle is: 25
 ```
 
-## 💡 Solution
-The program:
-1. Reads the base length from the user.
-2. Reads the height from the user.
-3. Applies the triangle area formula:
-   `(base × height) / 2`
-4. Displays the result.
+---
+
+## 💡 Solution Steps
+1. Read base from user
+2. Read height from user
+3. Apply formula: (base × height) / 2
+4. Print result
+
+---
 
 ## ⚡ Complexity Analysis
 
@@ -45,8 +53,9 @@ The program:
 | Time Complexity | O(1) |
 | Space Complexity | O(1) |
 
+---
+
 ## 👤 Author
 
-**Ramy Kamal**
-
+**Ramy Kamal**  
 GitHub: https://github.com/Ramykamal0
